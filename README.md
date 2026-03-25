@@ -1,5 +1,6 @@
-🇮🇳 Tamil Offensive Language Classification
-Hybrid IndicBERT + LSTM + CNN Model
+"#APR Project" 
+
+🇮🇳 Tamil Offensive Language Classification Hybrid IndicBERT + LSTM + CNN Model
 
 This project implements a hybrid deep-learning architecture for classifying Tamil text into six categories, focusing on offensive language detection in social media content.
 
@@ -15,8 +16,7 @@ CNN (1D) for capturing local linguistic features
 
 This hybrid design provides a strong balance between contextual understanding and phrase-level feature extraction.
 
-🧠 Model Architecture
-🔹 IndicBERT (Feature Extractor)
+🧠 Model Architecture 🔹 IndicBERT (Feature Extractor)
 
 Pre-trained model: ai4bharat/indic-bert
 
@@ -40,11 +40,7 @@ Produces final classification across 6 labels
 
 The model was trained on the Tamil Offensive Language Detection Dataset.
 
-Split	Samples
-Training	35,139
-Validation	4,388
-Test	4,392
-🏷️ Target Classes
+Split Samples Training 35,139 Validation 4,388 Test 4,392 🏷️ Target Classes
 
 The classifier predicts one of the following six categories:
 
@@ -64,11 +60,7 @@ not-Tamil
 
 Although the model achieves strong overall accuracy, it has difficulty detecting minority offensive categories due to significant class imbalance.
 
-Metric	Score
-Validation Weighted F1	0.6442
-Final Test Accuracy	0.7375
-Final Test Macro F1	0.2273
-🔍 Key Insight
+Metric Score Validation Weighted F1 0.6442 Final Test Accuracy 0.7375 Final Test Macro F1 0.2273 🔍 Key Insight
 
 Some minority offensive classes achieved F1 ≈ 0.00
 
@@ -82,9 +74,7 @@ Class-balanced loss
 
 Data augmentation
 
-⚙️ Setup & Execution
-1️⃣ Install Dependencies
-pip install transformers pandas scikit-learn accelerate torch torchvision torchaudio
+⚙️ Setup & Execution 1️⃣ Install Dependencies pip install transformers pandas scikit-learn accelerate torch torchvision torchaudio
 
 2️⃣ Configure Paths in the Notebook
 
